@@ -1,17 +1,49 @@
-# React + Vite
+# 📝 My Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**My Todo App** — це сучасний застосунок для керування завданнями, створений на **React 19.1.1**.  
+Проєкт реалізує всі базові можливості TODO-додатків: створення, редагування, видалення, дедлайни, сортування та навіть **перетягування завдань (Drag & Drop)**.
 
-Currently, two official plugins are available:
+Також присутні:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- підтримка **темної та світлої теми**
+- **голосове додавання завдань** (через Web Speech API)
+- **повідомлення про стан мережі** (онлайн / офлайн)
+- збереження даних у браузері
+- збереження даних на сервесі https://mockapi.io/
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Можливості
 
-## Expanding the ESLint configuration
+✅ Додавання, редагування та видалення завдань  
+✅ Встановлення та скасування дедлайнів  
+✅ Drag & Drop через **Dnd Kit** — можна змінювати порядок завдань  
+✅ Тема інтерфейсу: світла 🌞 / темна 🌙  
+✅ Голосове додавання завдань через 🎙️ Web Speech API  
+✅ Повідомлення при втраті або відновленні мережі  
+✅ Збереження списку завдань у `localStorage`  
+✅ Інтуїтивний, адаптивний дизайн
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
 
+## 🧠 Технології
+
+- ⚛️ **React 19.1.1**
+- 🎨 **Tailwind CSS**
+- ⚙️ **Vite** — швидкий збирач проєкту
+- 🗣️ **Web Speech API** — розпізнавання голосу
+- 🧩 **Dnd Kit** — перетягування завдань
+- 🌐 **React Context API** — стан мережі
+- 🌑 **Dark / Light Theme Toggle**
+
+---
+
+## 🧰 Встановлення та запуск
+
+1. Клонуйте репозиторій у нову папку:
+
+   ```bash
+   git clone https://github.com/ZakharKasatonov/My_Todo_App.git
+   npm install
+   npm run dev
+   ```
