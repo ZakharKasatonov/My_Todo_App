@@ -100,6 +100,6 @@ Also included:
   npm run dev
 ```
 
-## 📸 Попередній перегляд
+## 📸 Попередній перегляд (Preview)
 
-![My Todo App Screenshot](./src/assets/preview.png)
+![My Todo App Screenshot](./src/assets/preview.gif)
