@@ -1,0 +1,11 @@
+function formatDate(dateString) {
+  return new Date(dateString).toLocaleString('ru-Ru', {
+    day: 'numeric',
+    month: 'numeric',
+    year: 'numeric',
+    hour: '2-digit',
+    minute: '2-digit',
+  });
+}
+
+export default formatDate;

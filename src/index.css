@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+@theme {
+  --color-bg-light: #efebdc;
+  --color-bg-dark: #323232;
+  --color-btn-light: #87ceeb;
+  --color-btn-light-hv: #add8e6;
+  --color-btn-dark: #00008b;
+  --color-btn-dark-hv: #0000cd;
+  --color-text-light: #333;
+  --color-text-dark: #dedede;
+}
